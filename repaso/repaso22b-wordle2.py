@@ -14,6 +14,8 @@
 # GBBBB
 # GGBBG
 
+# Alternativa 2: formando una cadena nueva, letra a letra
+
 casos = int(input())
 
 for i in range(casos):
