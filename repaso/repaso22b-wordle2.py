@@ -1,4 +1,4 @@
-# Wordle: Letras coincidentes entre dos palabras
+# Wordle: Letras coincidentes
 # 
 # Entrada
 # 3
@@ -20,11 +20,12 @@ for i in range(casos):
     palabra1 = input()
     palabra2 = input()
     
+    respuesta = ""
     for pos in range(5):
         if palabra1[pos] == palabra2[pos]:
-            print("G", end="")
+            respuesta += "G"
         else:
-            print("B", end="")
-    print()
+            respuesta += "B"
+    print(respuesta)
     
 
